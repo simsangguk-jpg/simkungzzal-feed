@@ -1,0 +1,32 @@
+# 심쿵짤 (SimkungZzal) 공개 아카이브 피드
+
+유튜브 채널 **심쿵짤** (`@Guk2026`, 채널 ID `UC1RNW8pCCTZNiOLw8TYEDGg`)의 **공개 영상 메타데이터와 대표 카톡 GIF**만 담은 공개 정적 피드입니다.
+심쿵짤 안드로이드 앱이 유튜브 RSS(최신 15편 제한) 밖의 지난 영상까지 모두 보여 줄 수 있도록 앱이 읽습니다.
+
+- 개인정보(이름·전화번호·이메일 등) 없음 — 공개 채널의 공개 영상 제목·설명·게시일·조회수와 동물 GIF만 포함
+- 기준 시각(UTC): `2026-12-20T00:00:00+00:00` (2026-12-20 09:00 KST 수집)
+- 공개 영상 **40편** = 쇼츠 31편 + 장편 「우리아이 교훈만화」 9편 (최신순, 50편 제한 없음)
+- 대표 GIF **25편** — `gifs/{videoId}.gif` (카톡용 320×568, 10fps GIF)
+
+## 파일
+
+| 파일 | 설명 |
+|---|---|
+| `feed.xml` | YouTube Atom RSS(`feeds/videos.xml`)와 같은 스키마의 전수 피드 (최신순) |
+| `catalog.json` | `channelId`, `channelTitle`, `updatedAt`, `videos: [{ id, title, description, published, gifUrl }]` |
+| `gifs/{videoId}.gif` | 영상별 대표 카톡 GIF (있는 영상만) |
+
+## 주소
+
+- 피드: `https://raw.githubusercontent.com/simsangguk-jpg/simkungzzal-feed/main/feed.xml`
+- 카탈로그: `https://raw.githubusercontent.com/simsangguk-jpg/simkungzzal-feed/main/catalog.json`
+- GIF: `https://raw.githubusercontent.com/simsangguk-jpg/simkungzzal-feed/main/gifs/{videoId}.gif`
+
+## 새 영상 추가 방법 (자동 업로드 회차에서)
+
+1. `feed.xml` 맨 위(첫 `<entry>` 앞)에 새 영상 `<entry>` 추가 — YouTube RSS의 해당 영상 엔트리 형식 그대로
+   (`<id>yt:video:{ID}</id>`, `<yt:videoId>{ID}</yt:videoId>`, `<yt:channelId>UC1RNW8pCCTZNiOLw8TYEDGg</yt:channelId>`, `<title>`, `<link rel="alternate" href="…/shorts/{ID}"/>`,
+   `<published>`(UTC ISO), `<media:group>`의 `title`·`description`·`community/statistics views`).
+2. `catalog.json`의 `videos` 맨 앞에 `{ "id", "title", "description", "published", "gifUrl" }` 추가, `updatedAt`·`total` 갱신.
+3. 대표 카톡 GIF를 `gifs/{videoId}.gif`로 복사.
+4. 커밋·푸시 후 `feed.xml`·`catalog.json`·`gifs/{videoId}.gif`가 HTTP 200인지 확인.

@@ -4,9 +4,9 @@
 심쿵짤 안드로이드 앱이 유튜브 RSS(최신 15편 제한) 밖의 지난 영상까지 모두 보여 줄 수 있도록 앱이 읽습니다.
 
 - 개인정보(이름·전화번호·이메일 등) 없음 — 공개 채널의 공개 영상 제목·설명·게시일·조회수와 동물 GIF만 포함
-- 기준 시각(UTC): `2026-12-26T04:46:00+00:00` (2026-12-20 09:00 KST 전수 수집 · 14:00 KST 나무늘보 `DgkKGl7VzO0` · 22:30 KST 시바견 회차 `Uy-C4wyQsaI` · 12-21 00:52 KST 페럿 회차 `57NqfmvvyvE` · 12-21 13:31 KST 친칠라 회차 `Z-V0UPMrN_s` 추가 · 12-21 15:02 KST 기린 회차 `R-nuO7z8iWE` 추가 · 12-22 13:48 KST 박쥐 회차 `K-clowyCUPQ` 추가 · 12-22 22:29 KST 여우원숭이 회차 `gBiA4tf8lYY` 추가 · 12-23 07:35 KST 북극여우 회차 `sKtcSvLgSxg` 추가 · 12-23 13:41 KST 카멜레온 회차 `_fU50fwWk5E` 추가 · 12-24 04:07 KST 웰시코기 회차 `ud4itCvh7u4` 추가 · 12-24 07:33 KST 북극곰 회차 `a-oLkXJ_XKk` 추가 · 12-24 13:39 KST 눈표범 회차 `8dvWvGJWGko` 추가 · 12-24 22:22 KST 순록 회차 `EI3InIqoiI0` 추가 · 12-25 07:31 KST 코끼리 회차 `Y7TF2umESV8` 추가 · 12-25 13:38 KST 거북이 회차 `ARdryyYr0ek` 추가 · 12-25 22:26 KST 사자 회차 `2_tjouf4nxs` 추가 · 12-26 07:38 KST 캥거루 회차 `rBoTVWkmxSM` 추가 · 12-26 13:41 KST 비버 회차 `UTunoZ4Hmek` 추가)
-- 공개 영상 **58편** = 쇼츠 49편 + 장편 「우리아이 교훈만화」 9편 (최신순, 50편 제한 없음)
-- 대표 GIF **43편** — `gifs/{videoId}.gif` (카톡용 320×568, 10fps GIF)
+- 기준 시각(UTC): `2026-12-26T19:14:00+00:00` (2026-12-20 09:00 KST 전수 수집 · 14:00 KST 나무늘보 `DgkKGl7VzO0` · 22:30 KST 시바견 회차 `Uy-C4wyQsaI` · 12-21 00:52 KST 페럿 회차 `57NqfmvvyvE` · 12-21 13:31 KST 친칠라 회차 `Z-V0UPMrN_s` 추가 · 12-21 15:02 KST 기린 회차 `R-nuO7z8iWE` 추가 · 12-22 13:48 KST 박쥐 회차 `K-clowyCUPQ` 추가 · 12-22 22:29 KST 여우원숭이 회차 `gBiA4tf8lYY` 추가 · 12-23 07:35 KST 북극여우 회차 `sKtcSvLgSxg` 추가 · 12-23 13:41 KST 카멜레온 회차 `_fU50fwWk5E` 추가 · 12-24 04:07 KST 웰시코기 회차 `ud4itCvh7u4` 추가 · 12-24 07:33 KST 북극곰 회차 `a-oLkXJ_XKk` 추가 · 12-24 13:39 KST 눈표범 회차 `8dvWvGJWGko` 추가 · 12-24 22:22 KST 순록 회차 `EI3InIqoiI0` 추가 · 12-25 07:31 KST 코끼리 회차 `Y7TF2umESV8` 추가 · 12-25 13:38 KST 거북이 회차 `ARdryyYr0ek` 추가 · 12-25 22:26 KST 사자 회차 `2_tjouf4nxs` 추가 · 12-26 07:38 KST 캥거루 회차 `rBoTVWkmxSM` 추가 · 12-26 13:41 KST 비버 회차 `UTunoZ4Hmek` 추가 · 12-27 04:11 KST 웜뱃 회차 `zE3BlycO9Bk` 추가)
+- 공개 영상 **59편** = 쇼츠 50편 + 장편 「우리아이 교훈만화」 9편 (최신순, 50편 제한 없음)
+- 대표 GIF **44편** — `gifs/{videoId}.gif` (카톡용 320×568, 10fps GIF)
 
 ## 파일
 
